@@ -1,0 +1,11 @@
+{
+  "name": "blender-interior-render",
+  "displayName": "Blender Interior & Render",
+  "version": "1.0.0",
+  "description": "Blender interior architecture, Archimesh, Poly Haven asset/HDRI/PBR integration, and Cycles/AgX photorealistic rendering agent with self-healing environment setup.",
+  "suggestedPrompts": [
+    "Check Blender MCP status and set up the environment if needed",
+    "Design and render a modern minimalist living room with Archimesh and Poly Haven",
+    "Set up interior Cycles/AgX lighting with HDRI and area portals and inspect via look"
+  ]
+}

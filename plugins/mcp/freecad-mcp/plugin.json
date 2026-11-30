@@ -1,0 +1,11 @@
+{
+  "name": "freecad-mcp",
+  "displayName": "FreeCAD MCP",
+  "version": "1.0.0",
+  "description": "FreeCAD CAD & CalculiX FEM modeling agent backed by the freecad-mcp XML-RPC server (18 MCP tools, viewport inspection, parts library, and headless/async execution).",
+  "suggestedPrompts": [
+    "Check FreeCAD RPC status and create a new parametric CAD document",
+    "Model a bracket or flange with holes and inspect it via get_view",
+    "Run a CalculiX FEM structural analysis on a cantilever beam"
+  ]
+}

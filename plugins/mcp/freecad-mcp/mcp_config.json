@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "freecad": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "d:/workspace/freecad-mcp",
+        "freecad-mcp"
+      ]
+    }
+  }
+}
