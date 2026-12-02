@@ -1,0 +1,7 @@
+name: motion
+version: 1.0.0
+description: Make any video — 3D scene, HTML motion graphics, or real footage — from request to final encoded file. Judges the request, picks the right tool (Three.js, HyperFrames, FFmpeg), and gets the best result for the effort.
+sources:
+  - 13 Three.js skills (three.js r186, R3F 9.8 + drei 10.7)
+  - HyperFrames (hyperframes, hyperframes-cli, media-use)
+  - FFmpeg (HyperFrames engine + standard encoding practice)
